@@ -1,15 +1,15 @@
 {
   "apkSha256": "73c9cc5e73a5d65646274e1070ba45d82368f759d05b83e1fd6fda853f471c58",
   "apkUrl": "https://github.com/DietaryOx628937/msgrprobe-updates/releases/download/v1.0/MsgrProbe-v1.0-loader.apk",
-  "issuedAt": 1798218096218,
+  "issuedAt": 1798305038576,
   "minLoaderCode": 10,
   "minModuleCode": 10,
-  "notes": "v2.0.0 Remake: Chong thu hoi tang MSYS/XApp (X.5my.A00) giu nguyen bong bong tin/anh/video/file/voice/sticker ngay trong khung chat nhu Zalo + chan MSYS xoa cache anh/audio + Engine hieu ung 4 nac LOW/MEDIUM/HIGH/ULTRA dung SpriteBank sieu muot (13 mau + 87 khoa)",
-  "payloadSha256": "e65395da77098e3ac7aa278c33bc32dfb69d7072882f43d19d0a96300e85320b",
-  "payloadSig": "MEUCIQCTe7GE1nURYKk6R0R/hYfwMM8ZuWFJsRbAn4LdxMq8pgIgcixEUFLdfHtAoFbaXXnGIbOhvpKfhcMvdoi9KdhqQVw=",
-  "payloadUrl": "https://github.com/DietaryOx628937/msgrprobe-updates/releases/download/v2.0.0/MsgrProbe-payload-v2.0.0.apk",
-  "payloadVersionCode": 200,
-  "payloadVersionName": "2.0.0",
+  "notes": "v2.0.1: Sua 4 loi chong thu hoi E2EE - bat tin nen ngay tai MSGRenderedNotification/NewMessageNotification (ke ca chua mo chat), loc sach 'da xoa mot tin nhan', sua ten nguoi gui dinh URL avatar, va hook TamAttachmentProvider A01/A02/A0Y de sao chep & hien thi lai anh/file E2EE da thu hoi",
+  "payloadSha256": "d1e386a9a97593b678bc44424393253f603446f77094093373c78ed8b875cebc",
+  "payloadSig": "MEYCIQCWCx/NRbU5htx6lPDDGaBtDzUh3bN+gsxmmuc5VHaddAIhAKGP7yb2pFE9I16ViQJJ15XcXajQ+eSCXxa6vx3T+dOW",
+  "payloadUrl": "https://github.com/DietaryOx628937/msgrprobe-updates/releases/download/v2.0.1/MsgrProbe-payload-v2.0.1.apk",
+  "payloadVersionCode": 201,
+  "payloadVersionName": "2.0.1",
   "schema": 1,
   "targets": {
     "591.1.0.72.94": {
